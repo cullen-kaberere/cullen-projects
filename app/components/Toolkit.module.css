@@ -1,0 +1,151 @@
+.toolkit {
+  padding: 120px 24px;
+}
+
+.toolkitContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  font-size: clamp(40px, 5vw, 56px);
+  font-weight: 800;
+  margin-bottom: 80px;
+  text-align: center;
+  letter-spacing: -0.03em;
+  opacity: 0;
+}
+
+.sectionTitle.visible {
+  animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.toolkitContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.techStack {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.techStack.visible {
+  animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.2s forwards;
+}
+
+.subsectionTitle {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  color: rgb(var(--color-foreground));
+}
+
+.techGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.techIcon {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 40px;
+}
+
+.techIcon:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+.techName {
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 12px;
+  color: rgb(var(--color-foreground));
+}
+
+.services {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.services.visible {
+  animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.4s forwards;
+}
+
+.servicesList {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.serviceItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.serviceIcon {
+  width: 48px;
+  height: 48px;
+  background: rgb(var(--color-foreground));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.serviceContent h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: rgb(var(--color-foreground));
+}
+
+.serviceContent p {
+  font-size: 16px;
+  color: rgb(var(--color-muted));
+  line-height: 1.6;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1024px) {
+  .toolkitContent {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .techGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .techGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

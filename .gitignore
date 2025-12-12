@@ -1,0 +1,57 @@
+# ---------------------------------------
+# NEXT.JS / NODE PROJECT GITIGNORE
+# ---------------------------------------
+
+# Dependencies
+node_modules/
+
+# Next.js build outputs
+.next/
+out/
+
+# Production build
+dist/
+build/
+
+# v0.dev generated caches
+.v0/
+.v0-cache/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+.vercel/
+.netlify/
+*.pem
+
+# TypeScript artifacts (if v0.dev accidentally creates them)
+*.tsbuildinfo
+next-env.d.ts
+
+# Yarn / PNP
+.pnp.cjs
+.pnp.js
+.yarn/
+
