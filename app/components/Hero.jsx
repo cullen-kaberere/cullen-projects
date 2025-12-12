@@ -7,7 +7,7 @@ export default function Hero() {
     <section id="hero" className={styles.hero}>
       <div className={styles.heroContainer}>
         <div className={styles.heroContent}>
-          <p className={styles.greeting}>👋 Hello, I'm John Doe</p>
+          <p className={styles.greeting}>Hello, I'm Cullen</p>
           <h1 className={styles.title}>Building Digital Experiences</h1>
           <h2 className={styles.subtitle}>Full-Stack Developer & Designer</h2>
           <p className={styles.description}>
